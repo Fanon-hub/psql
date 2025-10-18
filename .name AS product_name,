@@ -1,0 +1,4 @@
+ product_name | price | number_of_purchases | total_value | customer_age | customer_gender 
+--------------+-------+---------------------+-------------+--------------+-----------------
+(0 rows)
+
